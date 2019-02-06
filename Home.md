@@ -22,17 +22,25 @@ The references used are:
 1. https://www.youtube.com/watch?v=-isSe2P8T-4 : from this reference we got to know the prototype of the automatic shoe 
    polishing machine . The outlook of the machine is being shown which is being designed very compactly. It is being 
    prepared by stainless steel, there is an arrangement to input the liquid polish.
-2. https://youtu.be/t1iw1KaOYfk  euronics phantom ksf6
-3. http://mechanical.srpec.org.in/files/Project/2015/13.pdf: 
+2. https://youtu.be/t1iw1KaOYfk : The reference helps us to understand the shape in which the machine is to be designed 
+   and the way it can be made portable(using a handle). The model shown is phantom KSM6 , which has a touch sensor for 
+   shoes detected and automatically stars the process.
+3. http://mechanical.srpec.org.in/files/Project/2015/13.pdf: we can develop a dual purpose machine. It depicts the way 
+   where and how the sole cleaner is to be paced, the shape of the bristle used. It shows how a separate arrangements are 
+   to be made for different colored(brown, black) shoes.
 4. http://www.ijettjournal.org/Special%20issue/NCAMES-2016/NCAMES-154.pdf: From this project an attempt has been made to 
    understand design and fabrication of an automatic shoe polishing machine to make the shoe polishing process 
    simpler.This project focuses on automation of the shoe polishing and shining process without any human involvement in 
    the process. This machine uses lead screw mechanism, dc motors for actuation, springs for gripping the shoe, Arduino 
    UNO ATMEGA-328 microcontroller and L298 motor driver circuit.
-3. http://www.ijirset.com/upload/september/78_Design.pdf
-You tube
-1.https://youtu.be/VOqOk8QjlL8
-2. https://youtu.be/ox0rWdE6DIc
+5. https://www.dolphy.in/automatic-shoe-shining-machine-silver.html : explains the material to be used for polishing.This 
+   Shoe shining machine has two brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
+   helps to serve the dual purposes of cleaning and polishing.it uses neutral wax.
+6. https://youtu.be/ox0rWdE6DIc : the more improved model where it uses a rubber mat(to prevent vibrations), base tray(to 
+   clean dirt,the brush thickness to be more for smooth polish.
+
+
+
 
 
 
