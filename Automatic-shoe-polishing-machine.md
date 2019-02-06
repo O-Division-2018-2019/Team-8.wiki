@@ -3,19 +3,19 @@
 1.	clients:
 2.	Users: public purpose 
 
-|Questions such as                                           |	This question helps the designer to|
+|Questions such as                                           |	This question helps the designer to   |
 |------------------------------------------------------------|----------------------------------------|
-|1. what should be the size of the machine?                  |Identify client’s objective|
-|2. what must be the maximum time to polish a pair of shoes? |                           |	
-|3. how you want to move the machine?                        |                           |
-|4. what should be the weight of the machine?                |                           |	
-|1. what should be the budget?                               |Identify constraints       |	
-|2. what should be the size of the shoe?                     |                           |
-|3. what is the color of the shoe to be polished?            |                           |
-|4. what type of shoes to be polished?                       |                           |                                                        |1. do you need the machine to be movable?                   |Establish function         |	
-|2. does the cleaning of the shoes required before polishing?|                           |
-|3. do you want he machine to clean the dirt by itself?      |                           |
-|4. should it stop polishing automatically?                  |                           |
+|1. what should be the size of the machine?                  |    Identify client’s objective         |
+|2. what must be the maximum time to polish a pair of shoes? |                                        |	
+|3. how you want to move the machine?                        |                                        |
+|4. what should be the weight of the machine?                |                                        |	
+|1. what should be the budget?                               |        Identify constraints            |	
+|2. what should be the size of the shoe?                     |                                        |
+|3. what is the color of the shoe to be polished?            |                                        |
+|4. what type of shoes to be polished?                       |                                        |                                                        |1. do you need the machine to be movable?                   |           Establish function           |	
+|2. does the cleaning of the shoes required before polishing?|                                        |
+|3. do you want he machine to clean the dirt by itself?      |                                        |
+|4. should it stop polishing automatically?                  |                                        |
 
 
 1.1 Identifying the client objectives 
