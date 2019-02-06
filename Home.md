@@ -2,6 +2,9 @@
 A hotel at Hubballi is interested in putting up an automatic shoe polisher as a part of their service to the customers . Unfortunately the existing solutions  are costly and we are being asked to make it at lower price. 
 
 # GATHERING PERTINANT INFORMATION
+
+![](https://images-na.ssl-images-amazon.com/images/I/51r3u7BdjhL.jpg)
+
 # INTRODUCTION
  Automatic shoe polishing machine is machine which is operated by the infrared system. In this we have to insert our shoe after inserting the shoe in it, the sensors in it get activated and the soft brush present in it starts rotating automatically and removes the dust from the shoe. Then press the shoe towards the nozzle which contains the cream polish, it is dispense through the nozzles. It is present under the black and brown brush. This all process is completed in just 30 seconds and your shoes are well polished. The shoe polishing machines are available in two types: First is executive deluxe which is fully automatic with the electronic timer. And the second one is Esteem which is semi-automatic with the electronic timer. Shoe polishing machine can be operated manually, in which machine remain on as long as switch is ON. By this we can shine our shoes any time or anywhere.They are very light and easy to carry in the pocket and it contains natural cream polish. With the help of this shoe polishing machine people’s get rid of getting hands dirty or black due to polish. This shoe polishing is time consuming job which can be easily solved by using auto shoe polishing machine.
 
@@ -10,6 +13,48 @@ A hotel at Hubballi is interested in putting up an automatic shoe polisher as a 
 • It cleans and polishes the shoes in few minutes.
 • They are compact and completely portable
 • These machines are suitable to use in the hotels.
+
+
+# Information sources 
+
+The references used are:
+
+1. https://www.youtube.com/watch?v=-isSe2P8T-4 : from this reference we got to know the prototype of the automatic shoe 
+   polishing machine . The outlook of the machine is being shown which is being designed very compactly. It is being 
+   prepared by stainless steel, there is an arrangement to input the liquid polish.
+2. https://youtu.be/t1iw1KaOYfk  euronics phantom ksf6
+3. http://mechanical.srpec.org.in/files/Project/2015/13.pdf: 
+4. http://www.ijettjournal.org/Special%20issue/NCAMES-2016/NCAMES-154.pdf: From this project an attempt has been made to 
+   understand design and fabrication of an automatic shoe polishing machine to make the shoe polishing process 
+   simpler.This project focuses on automation of the shoe polishing and shining process without any human involvement in 
+   the process. This machine uses lead screw mechanism, dc motors for actuation, springs for gripping the shoe, Arduino 
+   UNO ATMEGA-328 microcontroller and L298 motor driver circuit.
+3. http://www.ijirset.com/upload/september/78_Design.pdf
+You tube
+1.https://youtu.be/VOqOk8QjlL8
+2. https://youtu.be/ox0rWdE6DIc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # EXISTING SOLUTIONS
 # Model No. : OR-SSM-02 shoe polishing machine
@@ -37,7 +82,10 @@ Less maintenance
 # Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
 
 ![](https://rukminim1.flixcart.com/image/312/312/j2dltow0/shoe-polishing-machine/h/n/s/spm003-g-dynamic-original-imaetpw8mmweggug.jpeg?q=70)
-   fig 2.
+                    fig 2.
+
+Euronics Innovative Equipment have extensive Contacts & Rapport in Indian & International Market. Euronics “World Leaders in Washroom Automation Products & Entrance Facilities” acknowledged for its High Quality & Innovative Designs.
+Euronics designed an ESM4 shoe shining machine with sole cleaner whose design, Quality & Service were trusted by Top-Shopping Malls, Airport, 5 Star Hotel, Restaurants.Euronics Offers unrivalled Standards of Service based on a total commitment to customer satisfaction. 
 
         Table 1.2 
 |reqrirements   | specifications                    |
@@ -103,10 +151,6 @@ Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer 
 |Size            |	1.5 feet|
 |Application     |	Hotel, School, Malls, Restaurants, Household|
 |IR Sensor       |	Yes|
-
-
-
-
 
 
 
