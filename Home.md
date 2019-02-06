@@ -37,9 +37,11 @@ The references used are:
    Shoe shining machine has two brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
    helps to serve the dual purposes of cleaning and polishing.it uses neutral wax.
 6. https://youtu.be/ox0rWdE6DIc : the more improved model where it uses a rubber mat(to prevent vibrations), base tray(to 
-   clean dirt,the brush thickness to be more for smooth polish.
-
-
+   clean dirt,wider brush thickness made of sponge fibre for smooth polish.
+7. https://www.ijareeie.com/upload/september/15_2012_ece_12_EEIE%20ISS%203.pdf : Aimed at challenging the drawbacks of 
+   conventional shoe polishing machine operations, a new machine system is designed for performing polishing  which 
+   operates with infrared sensors and can detect the presence of a shoe in the slot. The components that are used open CV, 
+   Raspberry pi, SIFT, portable coin box. 
 
 
 
