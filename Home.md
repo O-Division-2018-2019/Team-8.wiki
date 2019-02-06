@@ -12,12 +12,12 @@ A hotel at Hubballi is interested in putting up an automatic shoe polisher as a 
 • These machines are suitable to use in the hotels.
 
 # EXISTING SOLUTIONS
-# Model No. : OR-SSM-02
+# Model No. : OR-SSM-02 shoe polishing machine
 ![](https://www.orchids.net.in/images/Shoe-Shining-Machine/2.jpg)
                Fig 1.
 
              Table 1.1 
-|reqrirements   | specifications   |
+|Reqrirements   | Specifications   |
 |---------------|------------------|
 |Operative      | Fully Automatic  |
 |Material       | Stainless Steel  |
@@ -34,9 +34,10 @@ High operational fluency
 Energy efficient
 Less maintenance
 
-# ESM4, Shoe Shining Machine(With Sole Cleaner)
+# Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
 
-![](https://www.euronics.co.in/wp-content/uploads/2017/11/esm-04-.jpg)![]
+![](https://rukminim1.flixcart.com/image/312/312/j2dltow0/shoe-polishing-machine/h/n/s/spm003-g-dynamic-original-imaetpw8mmweggug.jpeg?q=70)
+   fig 2.
 
         Table 1.2 
 |reqrirements   | specifications                    |
@@ -53,9 +54,10 @@ Less maintenance
 # Phantom, KSM6 Shoe Shining Machine
 
 ![](https://4.imimg.com/data4/AT/PH/MY-25667894/phantom-ksm6-shoe-shining-machine-250x250.jpg)
+   fig 3.
 
            Table 1.3
-|reqrirements   | specifications           |
+|Reqrirements   | Specifications           |
 |---------------|--------------------------|       
 |Material       |	Stainless Steel    |
 |Operation      |	Fully Automatic    |
@@ -65,6 +67,47 @@ Less maintenance
 |Time Protection|	15 sec             |
 |Polish capacity|	200 ML             |
 |Dimension      |	370 x 370 x 1200 mm|
+
+# Coin detecting shoe polishing machine
+
+![](https://sc01.alicdn.com/kf/HTB1RVZRIpXXXXXNaXXX760XFXXXj/200474491/HTB1RVZRIpXXXXXNaXXX760XFXXXj.png)
+    fig 4.
+
+Product Description
+Product functions: it can spray shoe oil on shoes automatically. also can polish shoes automatically from different directions. 
+Product features: 
+1- Shoe oil can be sprayed automatically. It can spray shoe oil on shoes automatically when customers put their shoes  close to the hole of spraying shoe oil, it doesn’t need to coat  shoe oil for your shoes by hands. 
+2- It can polish shoes automatically. It will work automatically when we put our shoes into the foot plate. It has a group of brushes to polish surface and both sides of  your shoes. brush can be rotated and moved, one side of the brush rotating, another side of the brush moving forward and backward in order to polish shoes more cleanly and more bright. 
+3- With advertisement lamp box. It’s  equipped with lamp box for owner to place poster whatever they like. customers can read the content of the poster and polish their shoes in the same time. 
+4-  Coin inserting system. It’s equipped with this coin-inserting system, if needs this function, customer only need to insert one coin, then it can polish one shoe. you can select to insert one coin to polish one or two pieces of your shoes. 
+
+# Single brush shoe shine machine
+
+![](https://5.imimg.com/data5/KG/PP/MY-6812489/us-03-shoe-shine-machine-500x500.jpg)
+          fig 4.
+
+Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer & Exporter” are the leading Manufacturer, Wholesaler and Retailer of a commendable and premium quality array of Shoe Horn, Shoe Shiner, Shoe Sole Clening Machine, Shoe Polishing Machine, etc. They are a Sole Proprietorship company and manufacture the high-quality range of products in varied specifications to fulfill the diverse needs of our clients. Under the headship of “Mr. Kalyan Patwa” (Proprietor), they have been able to accomplish emerging requirements and demands of our customers.
+
+           Table 1.4
+|Requirements    | Specifications|
+|----------------|---------------|
+|Voltage	 |220V|
+|Weight          |	8.5 kg|
+|Speed	         |900 rpm|
+|Model Number    |	US 03|
+|Brush Type      |	Animal hair|
+|Automation Grade|Automatic|
+|Polish Dispenser|	300 ml ms dispenser
+|Noise Level	 |No|
+|Color           |	Black|
+|Size            |	1.5 feet|
+|Application     |	Hotel, School, Malls, Restaurants, Household|
+|IR Sensor       |	Yes|
+
+
+
+
+
 
 
 
