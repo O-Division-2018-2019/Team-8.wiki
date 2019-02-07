@@ -15,7 +15,7 @@
 |4. what type of shoes to be polished?                       |                                        |
 |1. do you want the machine to be movable?                   |           Establish function           |	
 |2. is the cleaning of the shoes required before polishing?  |                                        |
-|3. do you want he machine to clean the dirt by itself?      |                                        |
+|3. do you want the machine to clean the dirt by itself?      |                                        |
 |4. should it stop polishing automatically?                  |                                        |
 
 
