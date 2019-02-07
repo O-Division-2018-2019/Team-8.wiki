@@ -43,6 +43,10 @@ The references used are:
    conventional shoe polishing machine operations, a new machine system is designed for performing polishing  which 
    operates with infrared sensors and can detect the presence of a shoe in the slot. The components that are used open CV, 
    Raspberry pi, SIFT, portable coin box. 
+8. https://www.irjet.net/archives/V4/i7/IRJET-V4I749.pdf : This paper reports the design and development
+   of the automatic shoe polishing machine which works using the electric polish dispenser. This machine is designed on 
+   the basis of time reduction in shoe polishing and to cover the full portion of the shoe with polish. It uses two 
+   brushes, Single motor, Sensors, Polish dispenser.
 
 # EXISTING SOLUTIONS
 
@@ -52,19 +56,22 @@ The references used are:
 
 The Polifix 2 plus version is a heavy and solid shoe polishing machine, which is very popular as a model for hotel floors, spacious shopping centres or capacious administrations. The three brushes used in this model have an impressive diameter of 22cm x 8cm in width and are extremely durable - together with the solid steel machine a long-term usage is guaranteed. The ergonomic stainless steel handle bar provides a secure hold for the user. The honeycombed rubber mat can be removed for easy cleaning of the machines ground thus turning the Polifix 2 plus into a shoe shine butler, which is ready-for-use at any time. The machine will be an enriching design highlight no matter which surface will be chosen: be it the lacquered version which is more quiet and down-to-earth or the stylish Chrome variant, the case of which always reflects your ambience in a perfect way.
 
-             
-
-FEATURES
-High operational fluency
-Energy efficient
-Less maintenance
+Features:
+1.High operational fluency.
+2.Energy efficient.
+3.Less maintenance.
 
 # Ronda 30 Decor
 
 ![](http://www.heuteuk.co.uk/images/ronda30decor_lrg.jpg)
         fig 3.
 
-Ronda 30 Decor presents itself as a real classic among shoe shine machines. A puristic design, a powerful motor and excellent value for money are the key characteristics of this model while it still does not require too much space. It uses 2 polishing brushes 1 pre cleaning brush. Boarding houses, hotels and office and administration buildings are places where this machine is at home.
+Ronda 30 Decor presents itself as a real classic among shoe shine machines. A puristic design, a powerful motor and excellent value for money are the key characteristics of this model while it still does not require too much space. It uses 2 polishing brushes 1 pre cleaning brush. Boarding houses, hotels and office and administration buildings are places where this machine is used.
+
+Dimensions:
+Width: 46cm 
+Depth: 30cm
+Height: 79cm
 
 # Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
 
@@ -72,10 +79,17 @@ Ronda 30 Decor presents itself as a real classic among shoe shine machines. A pu
                     fig 4.
 
 Euronics Innovative Equipment have extensive Contacts & Rapport in Indian & International Market. Euronics “World Leaders in Washroom Automation Products & Entrance Facilities” acknowledged for its High Quality & Innovative Designs.
-Euronics designed an ESM4 shoe shining machine with sole cleaner whose design, Quality & Service were trusted by Top-Shopping Malls, Airport, 5 Star Hotel, Restaurants.Euronics Offers unrivalled Standards of Service based on a total commitment to customer satisfaction. 
+Euronics designed an ESM4 shoe shining machine with sole cleaner that can be used at Malls, Airport, 5 Star Hotel, Restaurants. Euronics Offers unrivalled Standards of Service based on a total commitment to customer satisfaction. The machine has two different  brushes each with 2 different types of fibers – Nylon/Horse hair and Cotton thread that 
+helps to serve the dual purposes of cleaning and polishing.
+
+Dimensions
+1.Width : 42.5 cm
+2.Height: 56.5 cm
+3.Depth : 60 cm
+4.Weight: 13 kg
 
         Table 1.1 
-|reqrirements   | specifications                    |
+|Reqrirements   | Specifications                    |
 |---------------|------------------                 |
 |Material       |	Stainless Steel/Satin Finish|
 |Operation      |	Fully Automatic             |
@@ -127,7 +141,7 @@ Product features:
 ![](https://5.imimg.com/data5/KG/PP/MY-6812489/us-03-shoe-shine-machine-500x500.jpg)
                       fig 7.
 
-Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer & Exporter” are the leading Manufacturer, Wholesaler and Retailer of a commendable and premium quality array of Shoe Horn, Shoe Shiner, Shoe Sole Clening Machine, Shoe Polishing Machine, etc. They are a Sole Proprietorship company and manufacture the high-quality range of products in varied specifications to fulfill the diverse needs of our clients. Under the headship of “Mr. Kalyan Patwa” (Proprietor), they have been able to accomplish emerging requirements and demands of our customers.
+Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer & Exporter”  Manufacturer, Wholesaler and Retailer of a commendable and premium quality array of Shoe Horn, Shoe Shiner, Shoe Sole Clening Machine, Shoe Polishing Machine. They are a Sole Proprietorship company and manufacture the high-quality range of products in varied specifications to fulfill the diverse needs of  clients. They designed a shoe polishing machine that was compact and had a single brush that serves the purpose of single shoe colour. It produces less vibrations while operating.
 
            Table 1.3
 |Requirements    | Specifications|
