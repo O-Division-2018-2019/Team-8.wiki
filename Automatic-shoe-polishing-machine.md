@@ -9,16 +9,17 @@
 |2. what must be the maximum time to polish a pair of shoes? |     less than 3 minutes    |  O      |	
 |3. how you want to move the machine?                        |    by handle or wheels     |   O|
 |4. what should be the weight of the machine?                |   less than 6 kg          | O  |
-|1. what should be the budget?                               |    Rs.5000          | C |	
-|2. what should be the size of the shoe?                    |   7 UK            | C  |
-|3. what is the color of the shoe to be polished?            |     black       |  C   |
-|4. what type of shoes to be polished?                       |       canvas shoes   |   C  |
-|5. do you want the polisher to be a liquid or paste polisher? |     liquid       |   C    |
-|6. should there be two different compartments for cleaning and polishing?|     yes     |  C |
-|1. do you want the machine to be movable?                   |       yes         |   F   |	
-|2. is the cleaning of the shoes required before polishing?  |      yes        |   F   |
-|3. do you want the machine to clean the dirt by itself?     |         yes    |   F   |
-|4. Should it stop polishing automatically?                  |   yes        |   F  |
+|5. what should be the budget?                               |    Rs.5000          | C |	
+|6. what should be the size of the shoe?                    |   7 UK            | C  |
+|7. what is the color of the shoe to be polished?            |     black       |  C   |
+|8. what type of shoes to be polished?                       |       canvas shoes   |   C  |
+|9. do you want the polisher to be a liquid or paste polisher? |     liquid       |   C    |
+|10. should there be two different compartments for cleaning and polishing?|     yes     |  C |
+|11. do you want the machine to be movable?                   |       yes         |   F   |	
+|12. is the cleaning of the shoes required before polishing?  |      yes        |   F   |
+|13. do you want the machine to clean the dirt by itself?     |         yes    |   F   |
+|14. Should it stop polishing automatically?                  |   yes        |   F  |
+|15. Do you want the machine to blink and indicate the completion of polishing?| yes|F|
 
 
 
@@ -82,6 +83,7 @@ different compartments for cleaning and polishing.
 2. The machine must clean the shoes before polishing.
 3. The machine must clean the compartment dirt by itself.
 4. It must stop polishing automatically after some time.
+5. The machine will blink and indicate the completion of polishing.
 
 Problem definition version 1.3
  
@@ -90,5 +92,5 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 and weight less than 6 kg. The machine can be movable either by a handle (or) wheels.
 And the machine should consume less than 3 min to polish a pair of shoe. The machine 
 should be easily and freely movable. The machine must stop automatically after polishing.
-The machine should have an arrangement to clean the dust of shoes before polishing and must 
-be able to clean the compartment dirt too.  
+The machine should have an arrangement to clean the dust of shoes before polishing and blink 
+once the polishing is completed and must be able to clean the compartment dirt too.  
