@@ -14,6 +14,7 @@
 |2. what should be the size of the shoe?                     |                                        |
 |3. what is the color of the shoe to be polished?            |                                        |
 |4. what type of shoes to be polished?                       |                                        |
+|5. do you want the polisher to be a liquid or paste polisher |                                       |
 |1. do you want the machine to be movable?                   |           Establish function           |	
 |2. is the cleaning of the shoes required before polishing?  |                                        |
 |3. do you want the machine to clean the dirt by itself?     |                                        |
