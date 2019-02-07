@@ -18,8 +18,8 @@
 |1. do you want the machine to be movable?                   |       yes         |   F   |	
 |2. is the cleaning of the shoes required before polishing?  |      yes        |   F   |
 |3. do you want the machine to clean the dirt by itself?     |         yes    |   F   |
-|4. should it stop polishing automatically?                  |   yes        |   F  |
-
+|4. Should it stop polishing automatically?                  |   yes        |   F  |
+|5. Is the liquid polisher waterproof?| Yes | F |
 
 
 1.1 Identifying the client objectives 
@@ -29,7 +29,7 @@
 |1    | The machine should be compact                             |
 |2    | The maximum time to polish a pair of shoes is less than 3 minutes  |                          	
 |3    | The machine can be moved either by handle or by wheels              |                           
-|4    | The weight of the machine should be less than 6 kg                |
+|4    | The weight of the machine should be less than 6 kg                
 
 
 1.2 prioritize the identified design objectives
@@ -82,6 +82,7 @@ different compartments for cleaning and polishing.
 2. The machine must clean the shoes before polishing.
 3. The machine must clean the compartment dirt by itself.
 4. It must stop polishing automatically after some time.
+5. The liquid polisher being used is waterproof.
 
 
 problem definition version 1.3
@@ -92,4 +93,4 @@ and weight less than 6 kg. The machine can be movable either by a handle (or) wh
 And the machine should consume less than 3 min to polish a pair of shoe. The machine 
 should be easily and freely movable. The machine must stop automatically after polishing.
 The machine should have an arrangement to clean the dust of shoes before polishing and must 
-be able to clean the compartment dirt too.  
+be able to clean the compartment dirt too. Also the liquid polisher being used is waterproof.  
