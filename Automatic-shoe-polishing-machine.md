@@ -8,14 +8,15 @@
 |1. what should be the size of the machine?                  |    Identify client’s objective         |
 |2. what must be the maximum time to polish a pair of shoes? |                                        |	
 |3. how you want to move the machine?                        |                                        |
-|4. what should be the weight of the machine?                |                                        |	
+|4. what should be the weight of the machine?                |                                        |
+|5. should there be two different compartments for cleaning and polishing?|                             |
 |1. what should be the budget?                               |        Identify constraints            |	
 |2. what should be the size of the shoe?                     |                                        |
 |3. what is the color of the shoe to be polished?            |                                        |
 |4. what type of shoes to be polished?                       |                                        |
 |1. do you want the machine to be movable?                   |           Establish function           |	
 |2. is the cleaning of the shoes required before polishing?  |                                        |
-|3. do you want the machine to clean the dirt by itself?      |                                        |
+|3. do you want the machine to clean the dirt by itself?     |                                        |
 |4. should it stop polishing automatically?                  |                                        |
 
 
