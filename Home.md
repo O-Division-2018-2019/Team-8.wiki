@@ -63,6 +63,7 @@ Less maintenance
 
 ![](http://www.heuteuk.co.uk/images/ronda30decor_lrg.jpg)
         fig 3.
+
 Ronda 30 Decor presents itself as a real classic among shoe shine machines. A puristic design, a powerful motor and excellent value for money are the key characteristics of this model while it still does not require too much space. It uses 2 polishing brushes 1 pre cleaning brush. Boarding houses, hotels and office and administration buildings are places where this machine is at home.
 
 # Euronics ESM4 Shoe Shining Machine(With Sole Cleaner)
@@ -177,6 +178,7 @@ They move in steps based on pulses sent to the stator windings, thus they do not
 fig(7)
 
 |Sl. No.|Components/Parts used|Mechanisms/Working principal identified|Links|
+|-------|---------------------|---------------------------------------|-----|
 |1|Arduino(Electronic)|Arduino:-The Arduino board is a microcontroller Wi-Fi - Adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires.|https://learn.sparkfun.com/tutorials/what-is-an-arduino/all|
 | |Motors, Chassis(Mechanical)|Motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy Chassis: The outer structural framework of a piece of audio, radio, or computer equipment| |
 |2|IR-sensor(ELectronic)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings|https://www.electronicshub.org/ir-sensor/|
