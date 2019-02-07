@@ -161,4 +161,27 @@ Incepted in the year 2006 at Vadodara (Gujarat, India),  “Zankar Manufacturer 
 
 
 
+# cost estimation
+
+|   |description              |price   |
+|---|-------------------------|--------|
+|1. |arduino mega+cable       | Rs.930 |
+|2. |IR sensor                | Rs.60  |
+|3. |gear DC motor            | Rs.170 |
+|4. |2CH Relay module         | Rs.140 |
+|5. |POT 10K                  | Rs.8   |
+|6. |bread board              | Rs.75  |
+|7. |wire stripper            | Rs.55  |
+|8. |wire packet              | Rs.35  |
+|9. |LED                      | Rs.20  |
+|10.|SG-90 servo              | Rs.170 |
+|11.|jumper wire              | Rs.60  |
+|12.|12V 2A adopter           | Rs.200 |
+|13.|7805 Ic                  | Rs.15  |
+|14.|All in one resistor box  | Rs.35  |
+|   |total                    |Rs.1973 |
+
+
+
+
 
