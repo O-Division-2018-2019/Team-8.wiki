@@ -82,6 +82,9 @@ different compartments for cleaning and polishing.
 2. The machine must clean the shoes before polishing.
 3. The machine must clean the compartment dirt by itself.
 4. It must stop polishing automatically after some time.
+
+
+problem definition version 1.3
  
 
 as per the client's need ,a shoe polishing machine is to be prepared that is compact 
