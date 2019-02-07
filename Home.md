@@ -50,7 +50,7 @@ The references used are:
 ![](http://www.heuteuk.co.uk/images/polifix2_lrg.jpg)
                Fig 2.
 
-The Polifix 2 plus version is a heavy and solid shoe polishing machine, which is very popular as a model for hotel floors, spacious shopping centres or capacious administrations. The three brushes used in this model have an impressive diameter of 22cm x 8cm in width and are extremely durable - together with the solid steel machine a long-term usage is guaranteed. The ergonomic stainless steel handle bar provides a secure hold for the user. The honeycombed rubber mat can be removed for easy cleaning of the machine�s ground thus turning the Polifix 2 plus into a �shoe shine butler�, which is ready-for-use at any time. The machine will be an enriching design highlight no matter which surface will be chosen: be it the lacquered version which is more quiet and down-to-earth or the stylish Chrome variant, the case of which always reflects your ambience in a perfect way.
+The Polifix 2 plus version is a heavy and solid shoe polishing machine, which is very popular as a model for hotel floors, spacious shopping centres or capacious administrations. The three brushes used in this model have an impressive diameter of 22cm x 8cm in width and are extremely durable - together with the solid steel machine a long-term usage is guaranteed. The ergonomic stainless steel handle bar provides a secure hold for the user. The honeycombed rubber mat can be removed for easy cleaning of the machines ground thus turning the Polifix 2 plus into a shoe shine butler, which is ready-for-use at any time. The machine will be an enriching design highlight no matter which surface will be chosen: be it the lacquered version which is more quiet and down-to-earth or the stylish Chrome variant, the case of which always reflects your ambience in a perfect way.
 
              
 
@@ -102,6 +102,12 @@ Euronics designed an ESM4 shoe shining machine with sole cleaner whose design, Q
 |Time Protection|	15 sec             |
 |Polish capacity|	200 ML             |
 |Dimension      |	370 x 370 x 1200 mm|
+
+Features:
+1.Fully automatic machine
+2.Uses sensor technology
+3.Easy to use and clean your shes in seconds
+
 
 # Coin detecting shoe polishing machine
 
