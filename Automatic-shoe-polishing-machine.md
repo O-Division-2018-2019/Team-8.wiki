@@ -81,16 +81,15 @@ The machine consumes less than 3 mins to polish a pair of shoe.
 1. The machine is movable. 
 2. The machine must clean the shoes before polishing.
 3. The machine must clean the compartment dirt by itself.
-4. It must stop polishing automatically after some time.
+4. It must stop polishing automatically after a particular time.
 5. The machine will blink and indicate the completion of polishing.
-6. The machine should clean the shoes before polishing.
 
 Problem definition version 1.3
  
 
 As per the client's need ,a shoe polishing machine is to be prepared that is compact 
-and weight less than 6 kg. The machine can be movable either by a handle (or) wheels and must clean the shoes before polishing.
-And the machine should consume less than 3 min to polish a pair of shoe. The machine 
+and is of light weight. The machine can be moved either by a handle (or) wheels.
+And the machine should consume  minimum amount of time to polish a pair of shoe. The machine 
 should be easily and freely movable. The machine must stop automatically after polishing.
 The machine should have an arrangement to clean the dust of shoes before polishing and blink 
 once the polishing is completed and must be able to clean the compartment dirt too. 
