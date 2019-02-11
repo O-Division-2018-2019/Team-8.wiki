@@ -14,9 +14,9 @@
 |7. what is the color of the shoe to be polished?            |     black       |  C   |
 |8. what type of shoes to be polished?                       |       canvas shoes   |   C  |
 |9. do you want the polisher to be a liquid or paste polisher? |     liquid       |   C    |
-|10. should there be two different compartments for cleaning and polishing?|     yes     |  F |
+|10. should there be two different compartments for cleaning and polishing?|     yes     |  C |
 |11. do you want the machine to be movable?                   |       yes         |   F   |	
-|12. is the cleaning of the shoes required before polishing?  |      yes        |   F   |
+|12. Is the cleaning of the shoes required before polishing?  |      yes        |   F   |
 |13. do you want the machine to clean the dirt by itself?     |         yes    |   F   |
 |14. Should it stop polishing automatically?                  |   yes        |   F  |
 |15. Do you want the machine to blink and indicate the completion of polishing?| yes|F|
