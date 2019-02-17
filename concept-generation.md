@@ -1,0 +1,31 @@
+# CONCEPT GENERATION
+
+# PROBLEM DEFINITION 
+
+As per the client's need ,a shoe polishing machine is to be prepared that is compact and is of light weight. The machine can be moved either by a handle (or) wheels. And the machine should consume minimum amount of time to polish a pair of shoe. The machine should be easily and freely movable. The machine must stop automatically after polishing. The machine should have an arrangement to clean the dust of shoes before polishing and blink once the polishing is completed and must be able to clean the compartment dirt too.
+
+# LIST OF INPUT AND OUTPUT OF THE AUTOMATIC SHOE POLISHING MACHINE
+
+| Input        | Output             |
+|--------------|--------------------|
+|power supply  |vibrations and heat |
+|liquid polish |polishes the shoes  |
+|shoe          |cleaned and polished|
+
+# REPRESENTATION OF BLACK BOX MODEL
+
+![img_20190217_132249](https://user-images.githubusercontent.com/47132090/52910460-a8942680-32bd-11e9-9e37-1daed9107b5b.jpg)
+
+# LIST OF THE FUNCTIONS
+
+![img_20190217_132504](https://user-images.githubusercontent.com/47132090/52910486-06287300-32be-11e9-9b75-71e2986a50bc.jpg)
+
+# GLASS BOX REPRESENTATION OF THE SYSTEM
+
+# MORPHOLOGICAL CHART
+
+![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910793-9cf72e80-32c2-11e9-92c9-1328d2159078.jpg)
+
+![img_20190217_144017](https://user-images.githubusercontent.com/47132090/52910801-bb5d2a00-32c2-11e9-8613-0d59e0ae9ec8.jpg)
+
+
