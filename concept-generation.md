@@ -22,6 +22,8 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # GLASS BOX REPRESENTATION OF THE SYSTEM
 
+![screenshot 4](https://user-images.githubusercontent.com/47130873/52914080-10f8fd00-32ea-11e9-866d-729ea09d61f4.png)
+
 # MORPHOLOGICAL CHART
 
 ![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910793-9cf72e80-32c2-11e9-92c9-1328d2159078.jpg)
