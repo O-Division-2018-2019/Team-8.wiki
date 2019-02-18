@@ -27,16 +27,20 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
-|01| lifting | moved from one place to another|
-|  02  | pushing| easily transferable |
+|01| lifting | |
+| | | moved from one place to another|
+|  02  | pushing||
+| | | easily transferable |
 
 2. Pre-polishing actions
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
-|1.surface cleaning | place shoe|sense shoe|
+|1.surface cleaning | place shoe|
+|  |sense shoe| |
 |                 |           |clean shoe|
-|2.sole cleaning  |       |start bristtle brushing|
+|2.sole cleaning  |       |  |
+|  |  | start bristtle brushing|
 |                 |           |remove sole dirt|
 
 3. Polishing actions
@@ -52,14 +56,20 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
-|notify|  | indicates completion of polishing|
+|notify|  | |
+| | |indicates completion of polishing|
 | |  | stops wheel rotation|
-|clean cabinet dirt|remove placed shoe| cleans cabinet dirt|
+|clean cabinet dirt|remove placed shoe| |
+| | |cleans cabinet dirt|
 
 
-# GLASS BOX REPRESENTATION OF THE SYSTEM
+# FUNCTIONAL TREE REPRESENTATION
 
 ![screenshot 4](https://user-images.githubusercontent.com/47130873/52914080-10f8fd00-32ea-11e9-866d-729ea09d61f4.png)
+
+# GLASS  BOX REPRESENTATION
+
+
 
 # MORPHOLOGICAL CHART
 
