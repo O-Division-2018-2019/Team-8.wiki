@@ -1,5 +1,6 @@
 # CONCEPT GENERATION
 
+
 # PROBLEM DEFINITION 
 
 As per the client's need ,a shoe polishing machine is to be prepared that is compact and is of light weight. The machine can be moved either by a handle (or) wheels. And the machine should consume minimum amount of time to polish a pair of shoe. The machine should be easily and freely movable. The machine must stop automatically after polishing. The machine should have an arrangement to clean the dust of shoes before polishing and blink once the polishing is completed and must be able to clean the compartment dirt too.
@@ -19,6 +20,42 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 # LIST OF THE FUNCTIONS
 
 ![img_20190217_132504](https://user-images.githubusercontent.com/47132090/52910486-06287300-32be-11e9-9b75-71e2986a50bc.jpg)
+
+# TABLE OF USERS AND SYSTEM INTERACTION
+
+1. Movement of machine
+
+| Steps|User actions|Machine actions|
+|------|------------|---------------|
+|01| lifting | moved from one place to another|
+|  02  | pushing| easily transferable |
+
+2. Pre-polishing actions
+
+| Steps|User actions|Machine actions|
+|------|------------|---------------|
+|1.surface cleaning | place shoe|sense shoe|
+|                 |           |clean shoe|
+|2.sole cleaning  |       |start bristtle brushing|
+|                 |           |remove sole dirt|
+
+3. Polishing actions
+
+| Steps|User actions|Machine actions|
+|------|------------|---------------|
+|polishing| |sense cleaned shoes|
+|    |    | extract liquid polish|
+|     |    | sets wheel rotation|
+|    |  | polish|
+
+4. Post-polishing
+
+| Steps|User actions|Machine actions|
+|------|------------|---------------|
+|notify|  | indicates completion of polishing|
+| |  | stops wheel rotation|
+|clean cabinet dirt|remove placed shoe| cleans cabinet dirt|
+
 
 # GLASS BOX REPRESENTATION OF THE SYSTEM
 
