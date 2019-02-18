@@ -37,10 +37,10 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
 |1.surface cleaning | place shoe|
-|  |sense shoe| |
+|  | |sense shoe |
 |                 |           |clean shoe|
 |2.sole cleaning  |       |  |
-|  |  | start bristtle brushing|
+|  |  | start bristle brushing|
 |                 |           |remove sole dirt|
 
 3. Polishing actions
@@ -52,7 +52,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 |     |    | sets wheel rotation|
 |    |  | polish|
 
-4. Post-polishing
+4. Post-polishing actions
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
