@@ -15,9 +15,30 @@
 |Light weight of machine|4|
 
 # PUGH CHART
+
 |Objectives|Design idea 1| Design idea 2| Design idea 3| Design idea 4|
 |----------|-------------|--------------|--------------|--------------|
 |Compact size|  | datum|
 | Minimum time consumption|   datum|
 | Movement of machine|  |datum|
 | Light weight of machine| |datum|
+
+Identified Subsystems names
+|sl.no|Subsystem name|
+|-----|--------------|
+|01   |Collecting the shoe|
+|02   |Receiving the commands|
+|03   |Cleaning and polishing the shoe|
+|04   |Indicating the completion of work|
+
+Interaction details
+
+|       Subsystem 01              |
+|--------|--------|---------|--------|   
+|        |subsystem 2|subsystem 3|subsystem 4|
+|Energy interaction| no | yes  | no |  
+|Data interaction| yes  | no  | yes |
+|Material interaction|  yes  | yes | no |
+|spatial interaction| no | yes | no |
+
+explanation:
