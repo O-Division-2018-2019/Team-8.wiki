@@ -33,7 +33,7 @@ Identified Subsystems names
 
 Interaction details
 
-|       Subsystem 01              |
+|        |Subsystem 01|    |        |
 |--------|--------|---------|--------|   
 |        |subsystem 2|subsystem 3|subsystem 4|
 |Energy interaction| no | yes  | no |  
@@ -41,4 +41,7 @@ Interaction details
 |Material interaction|  yes  | yes | no |
 |spatial interaction| no | yes | no |
 
-explanation:
+Explanation:Sub system 01
+There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further commands.
+Since there is transfer of liquid polisher there exist data interaction 
+
