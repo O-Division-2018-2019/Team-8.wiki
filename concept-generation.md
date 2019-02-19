@@ -60,8 +60,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # GLASS  BOX REPRESENTATION
 
-![screenshot 6](https://user-images.githubusercontent.com/47130873/52985566-6df3d080-341a-11e9-81b0-96fcda141b0b.png)
-
+![glassbox](https://user-images.githubusercontent.com/47130873/52996013-41ec4580-3442-11e9-893e-ca18c0344d31.png)
 
 # MORPHOLOGICAL CHART
 
