@@ -78,18 +78,18 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 ![img_20190217_144017](https://user-images.githubusercontent.com/47132090/52910801-bb5d2a00-32c2-11e9-8613-0d59e0ae9ec8.jpg)
 
-conceptual design 1
+#CONCEPTUAL DESIGN 1
 
 ![screenshot 9](https://user-images.githubusercontent.com/47130873/52986258-27ec3c00-341d-11e9-8479-c27a116a098c.png)
 
-conceptual design 2
+#CONCEPTUAL DESIGN 2
 
 ![screenshot 12](https://user-images.githubusercontent.com/47130873/52986571-017ad080-341e-11e9-9c74-aeb899a67a5a.png)
 
-conceptual design 3
+#CONCEPTUAL DESIGN 3
 
 ![screenshot 15](https://user-images.githubusercontent.com/47130873/52986790-d47aed80-341e-11e9-985b-2ae2c7cb8d1b.png)
 
-conceptual design 4
+#CONCEPTUAL DESIGN 4
 
 ![screenshot 18](https://user-images.githubusercontent.com/47130873/52987641-f6c23a80-3421-11e9-9ce3-5b37c715fa16.png)
