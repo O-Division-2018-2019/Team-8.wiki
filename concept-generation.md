@@ -65,9 +65,8 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # MORPHOLOGICAL CHART
 
-![img_20190217_135207](https://user-images.githubusercontent.com/47132090/52910793-9cf72e80-32c2-11e9-92c9-1328d2159078.jpg)
+![image](https://user-images.githubusercontent.com/47132090/52994260-fedba380-343c-11e9-899f-537faf6da06b.png)
 
-![img_20190217_144017](https://user-images.githubusercontent.com/47132090/52910801-bb5d2a00-32c2-11e9-8613-0d59e0ae9ec8.jpg)
 
 # CONCEPTUAL DESIGN 1
 
