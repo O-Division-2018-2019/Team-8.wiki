@@ -56,7 +56,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # FUNCTIONAL TREE REPRESENTATION
 
-![screenshot 4](https://user-images.githubusercontent.com/47130873/52914080-10f8fd00-32ea-11e9-866d-729ea09d61f4.png)
+![glass box](https://user-images.githubusercontent.com/47130873/52995854-d7d3a080-3441-11e9-8396-b226fea74b3a.png)
 
 # GLASS  BOX REPRESENTATION
 
