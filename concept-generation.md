@@ -23,16 +23,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # TABLE OF USERS AND SYSTEM INTERACTION
 
-1. Movement of machine
-
-| Steps|User actions|Machine actions|
-|------|------------|---------------|
-|01| lifting | |
-| | | moved from one place to another|
-|  02  | pushing||
-| | | easily transferable |
-
-2. Pre-polishing actions
+1. Pre-polishing actions
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
@@ -43,7 +34,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 |  |  | start bristle brushing|
 |                 |           |remove sole dirt|
 
-3. Polishing actions
+2. Polishing actions
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
@@ -52,7 +43,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 |     |    | sets wheel rotation|
 |    |  | polish|
 
-4. Post-polishing actions
+3. Post-polishing actions
 
 | Steps|User actions|Machine actions|
 |------|------------|---------------|
