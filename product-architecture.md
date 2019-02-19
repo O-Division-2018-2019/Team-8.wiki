@@ -25,10 +25,44 @@
 |- score|4|0|18|0|
 |Total score|+18|+22|-12|0|
 
+# JUSTIFICATIONS OF PUGH CHART
+
+|Design idea no. 1|Objective|Score given |Justification|
+| | Compact size|   |      |
+| | Minimum time consumption|     |     |
+| |Movement |       |        |
+| |Light weight|       |         |
+
+
+|Design idea no. 2|Objective|Score given |Justification|
+| | Compact size|   |      |
+| | Minimum time consumption|     |     |
+| |Movement |       |        |
+| |Light weight|       |         |
+
+
+|Design idea no. 3|Objective|Score given |Justification|
+| | Compact size|   |      |
+| | Minimum time consumption|     |     |
+| |Movement |       |        |
+| |Light weight|       |         |
+
+
+|Design idea no. 4|Objective|Score given |Justification|
+| | Compact size|   |      |
+| | Minimum time consumption|     |     |
+| |Movement |       |        |
+| |Light weight|       |         |
+
+
+
+
+
 
 Identified Subsystems names
-|sl.no|Subsystem name|
-|-----|--------------|
+
+|sl. no|Subsystem name  |
+|-----|-----------------|
 |01   |Collecting the shoe|
 |02   |Receiving the commands|
 |03   |Cleaning and polishing the shoe|
