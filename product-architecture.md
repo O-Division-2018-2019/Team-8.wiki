@@ -2,8 +2,8 @@
 # OBJECTIVES
 1. Compact size
 2. Minimum time consumption
-3. Movement of machine
-4. Light weight of machine
+3. Movement 
+4. Light weight
 
 # WEIGHTAGE FOR OBJECTIVES
 
@@ -11,8 +11,8 @@
 |----------|---------|
 |Compact size|8|
 |Minimum time consumption|10|
-|Movement of machine|6|
-|Light weight of machine|4|
+|Movement |6|
+|Light weight |4|
 
 # PUGH CHART
 |Objectives|Weightage|Design idea 1| Design idea 2| Design idea 3| Design idea 4|
@@ -28,6 +28,7 @@
 # JUSTIFICATIONS OF PUGH CHART
 
 |Design idea no. 1|Objective|Score given |Justification|
+|-----------------|---------|------------|-------------|
 | | Compact size|   |      |
 | | Minimum time consumption|     |     |
 | |Movement |       |        |
@@ -35,6 +36,7 @@
 
 
 |Design idea no. 2|Objective|Score given |Justification|
+|-----------------|---------|------------|-------------|
 | | Compact size|   |      |
 | | Minimum time consumption|     |     |
 | |Movement |       |        |
@@ -42,6 +44,7 @@
 
 
 |Design idea no. 3|Objective|Score given |Justification|
+|-----------------|---------|------------|-------------|
 | | Compact size|   |      |
 | | Minimum time consumption|     |     |
 | |Movement |       |        |
@@ -49,6 +52,7 @@
 
 
 |Design idea no. 4|Objective|Score given |Justification|
+|-----------------|---------|------------|-------------|
 | | Compact size|   |      |
 | | Minimum time consumption|     |     |
 | |Movement |       |        |
