@@ -86,3 +86,6 @@ conceptual design 2
 
 ![screenshot 12](https://user-images.githubusercontent.com/47130873/52986571-017ad080-341e-11e9-9c74-aeb899a67a5a.png)
 
+conceptual design 3
+
+![screenshot 15](https://user-images.githubusercontent.com/47130873/52986790-d47aed80-341e-11e9-985b-2ae2c7cb8d1b.png)
