@@ -67,6 +67,8 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 ![image](https://user-images.githubusercontent.com/47132090/52994260-fedba380-343c-11e9-899f-537faf6da06b.png)
 
+![image](https://user-images.githubusercontent.com/47132090/52994416-7c071880-343d-11e9-8e6f-850c268cb295.png)
+
 
 # CONCEPTUAL DESIGN 1
 
