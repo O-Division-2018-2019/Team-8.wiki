@@ -36,9 +36,10 @@ Identified Subsystems names
 
 Interaction details
 
-|        |Subsystem 01|    |        |
-|--------|--------|---------|--------|   
+|        |Subsystem 01|          |           |
+|--------|------------|----------|-----------|   
 |        |subsystem 2|subsystem 3|subsystem 4|
+|--------|-----------|-----------|-----------|
 |Energy interaction| no | yes  | no |  
 |Data interaction| yes  | no  | yes |
 |Material interaction|  yes  | yes | no |
