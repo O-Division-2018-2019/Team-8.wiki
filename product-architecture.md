@@ -85,8 +85,8 @@ Explanation:Sub system 01
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
 Since there is usage of shoe,there exist material interaction.Between subsystem 01 and 03 supply of power is needed hence there is energy interaction and also there is transfer of liquid polisher for cleaning.Since the dimensions of the shoe are considered there exists spatial interaction between sub system 01 and 03.
 
-| | sub system 02|||
-|--|-------------|---|---|
+| | sub system 02||
+|--|-------------|---|
 | | sub system 01| sub system 03|
 |Energy interaction|No|Yes|
 |Data interaction|No|Yes|
@@ -96,8 +96,8 @@ Since there is usage of shoe,there exist material interaction.Between subsystem 
 Explanation:Sub system 02
 There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.
 
-| | sub system 03|||
-|--|-------------|---|---|
+| | sub system 03||
+|--|-------------|---|
 | | sub system 01| sub system 02|
 |Energy interaction|No|No|
 |Data interaction|No|No|
