@@ -17,7 +17,7 @@
 # PUGH CHART
 |Objectives|Weightage|Design idea 1| Design idea 2| Design idea 3| Design idea 4|
 |----------|-------------|--------------|--------------|--------------|-------------|
-|Compact size|8| + +|  +|-   | datum|
+|Compact size|8| + |  +|-   | datum|
 | Minimum time consumption |10|  0|+|-|    datum|
 | Movement |6|  +|0|+       |datum|
 | Light weight |4|-| +|0|datum|
