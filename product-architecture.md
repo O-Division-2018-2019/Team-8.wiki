@@ -23,7 +23,7 @@
 | Light weight |4|-| -|0|datum|
 |+ score|--|22|22|6|
 |- score|--|4|0|18|
-|Total score|--|+14|+18|-12|
+|Total score|--|+10|+14|-12|
 
 # JUSTIFICATIONS OF PUGH CHART
 
