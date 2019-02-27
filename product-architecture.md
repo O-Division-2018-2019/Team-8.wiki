@@ -21,8 +21,8 @@
 | Minimum time consumption |10|  0|+|-|    datum|
 | Movement |6|  +|0|+       |datum|
 | Light weight |4|-| -|0|datum|
-|+ score|--|22|22|6|
-|- score|--|4|0|18|
+|+ score|--|14|18|6|
+|- score|--|4|4|18|
 |Total score|--|+10|+14|-12|
 
 # JUSTIFICATIONS OF PUGH CHART
