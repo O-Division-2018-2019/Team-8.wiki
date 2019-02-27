@@ -53,10 +53,10 @@
 
 |Design idea no. 4|Objective|Score given |Justification|
 |-----------------|---------|------------|-------------|
-| | Compact size|datum  |-    |
-| | Minimum time consumption|datum|  -   |
-| |Movement |datum|  -    |
-| |Light weight|datum|  -   |
+| | Compact size|datum  |--    |
+| | Minimum time consumption|datum|  --   |
+| |Movement |datum|  --    |
+| |Light weight|datum|  --   |
 
 
 
