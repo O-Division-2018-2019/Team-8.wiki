@@ -45,10 +45,10 @@
 
 |Design idea no. 3|Objective|Score given |Justification|
 |-----------------|---------|------------|-------------|
-| | Compact size|-|the size is of design 3 is huge and requires many components hence datum is better|
+| | Compact size|-|the size of design 3 is huge and requires many components hence datum is better|
 | | Minimum time consumption|-|more time consumption because of the complexity of the design|
 | |Movement |+|trolley will be used to move design 3 hence it can easily be moved as compared to datum|
-| |Light weight|0|both datum and design 3 will have same weight because almost smae number of components will be used|
+| |Light weight|0|both datum and design 3 will have same weight because almost same number of components will be used|
 
 
 |Design idea no. 4|Objective|Score given |Justification|
