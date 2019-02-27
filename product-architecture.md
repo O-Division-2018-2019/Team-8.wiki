@@ -20,10 +20,10 @@
 |Compact size|8| + |  +|-   | datum|
 | Minimum time consumption |10|  0|+|-|    datum|
 | Movement |6|  +|0|+       |datum|
-| Light weight |4|-| +|0|datum|
+| Light weight |4|-| -|0|datum|
 |+ score|--|22|22|6|
 |- score|--|4|0|18|
-|Total score|--|+18|+22|-12|
+|Total score|--|+14|+18|-12|
 
 # JUSTIFICATIONS OF PUGH CHART
 
