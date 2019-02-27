@@ -29,10 +29,11 @@
 
 |Design idea no. 1|Objective|Score given |Justification|
 |-----------------|---------|------------|-------------|
-| | Compact size|   |      |
-| | Minimum time consumption|     |     |
-| |Movement |       |        |
-| |Light weight|       |         |
+| | Compact size|  + |design 1 will have all the components arranged intact as compared to datum|
+| | Minimum time consumption|0|
+Because both design 1 and datum will consume same amount of time to polish the shoe|
+| |Movement |+|design 1 will have wheels attached hence can be moved easily|
+| |Light weight|-|design 1 will contain more components therefore it will be heavy as compared to datum|
 
 
 |Design idea no. 2|Objective|Score given |Justification|
