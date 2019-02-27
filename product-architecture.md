@@ -58,6 +58,9 @@
 | |Movement |datum|  --    |
 | |Light weight|datum|  --   |
 
+![clustering](https://user-images.githubusercontent.com/47132090/53516651-cac64980-3af2-11e9-9908-87f7a4ab49d1.png)
+
+
 
 
 
