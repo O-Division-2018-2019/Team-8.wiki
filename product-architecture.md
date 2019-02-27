@@ -38,7 +38,7 @@
 |Design idea no. 2|Objective|Score given |Justification|
 |-----------------|---------|------------|-------------|
 | | Compact size|+|design 2 will have all the components arranged intact as compared to the datum|
-| | Minimum time consumption|     |+|the shoe can easily be moved to next compartment through the roller hence less time will be consumed |
+| | Minimum time consumption|+|the shoe can easily be moved to next compartment through the roller hence less time will be consumed|
 | |Movement |0|both will almost have same weight hence movement of both will be in the same way|
 | |Light weight|-|datum is way too light than design 2 because less components will be used|
 
