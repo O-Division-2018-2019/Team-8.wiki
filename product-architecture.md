@@ -60,7 +60,7 @@
 
 ![clustering](https://user-images.githubusercontent.com/47132090/53516651-cac64980-3af2-11e9-9908-87f7a4ab49d1.png)
 
-
+# COMPONENT HIERARCHY
 ![compo](https://user-images.githubusercontent.com/47132090/53518997-3ced5d00-3af8-11e9-8277-3c27440d788a.png)
 
 
