@@ -63,6 +63,7 @@
 # COMPONENT HIERARCHY
 
 
+![compo](https://user-images.githubusercontent.com/47132090/53682800-7fdd4980-3d1f-11e9-8bfc-bdb2bf27fc3b.png)
 
 
 
