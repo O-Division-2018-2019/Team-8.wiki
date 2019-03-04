@@ -75,7 +75,7 @@ Identified Subsystems names
 |02   |Polishing|
 |03   |Post polishing|
 
-Interaction details
+# Interaction details
 
 |        |Subsystem 01|          |          
 |--------|------------|----------|
@@ -85,7 +85,7 @@ Interaction details
 |Material interaction|  Yes  | Yes | 
 |spatial interaction| No | Yes | 
 
-Explanation:Sub system 01
+# Explanation: Sub system 01
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
 Since there is usage of shoe,there exist material interaction.Between subsystem 01 and 03 supply of power is needed hence there is energy interaction and also there is transfer of liquid polisher for cleaning.Since the dimensions of the shoe are considered there exists spatial interaction between sub system 01 and 03.
 
@@ -97,7 +97,7 @@ Since there is usage of shoe,there exist material interaction.Between subsystem 
 |Material interaction|No|No|
 |Spatial interaction|No|No|
 
-Explanation:Sub system 02
+# Explanation:Sub system 02
 There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.
 
 | | sub system 03||
@@ -108,5 +108,5 @@ There is transfer of energy for the process of cleaning and polishing hence ther
 |Material interaction|Yes|No|
 |Spatial interaction|Yes|No|
 
-Explanation:Sub system 03:
+# Explanation:Sub system 03:
 There exists material interaction between sub system 03 and 01 since shoe is a material here,there also exists spatial interaction since the dimensions of the shoe is required.After the completion of work the machine has to indicate the completion of work hence there exists data interaction between sub system 03 and 02.
