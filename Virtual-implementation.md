@@ -1,11 +1,13 @@
 # VIRTUAL IMPLEMENTATION
+# Subsystem - 1
 
-# Circuit diagram
+# 3-dimensional diagram
 
 
 
 
 # Flow chart
+
 
 
 
