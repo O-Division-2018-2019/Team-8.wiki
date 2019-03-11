@@ -32,6 +32,7 @@
 
 # 2. Flow chart
 
+![image](https://user-images.githubusercontent.com/47132090/54153802-7615bd80-4466-11e9-97dd-0f530c735a7b.png)
 
 # 3. Circuit diagram
 
