@@ -5,6 +5,8 @@
 
 # 2. Flow chart
 
+![image](https://user-images.githubusercontent.com/47132090/54153540-df490100-4465-11e9-86b4-b20a16b0d1b9.png)
+
 
 # 3. Circuit diagram
 
