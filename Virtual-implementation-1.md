@@ -13,7 +13,7 @@
 
 # 4. Bill of materials
 
-![bill1](https://user-images.githubusercontent.com/47130828/54327379-eb80ba00-462f-11e9-8272-c854003444de.PNG)
+![bill1 (2)](https://user-images.githubusercontent.com/47130828/54327765-436bf080-4631-11e9-8ec0-a16c0adcc8d0.PNG)
 
 # Sub-system - 2
 # 1. 3-D diagram
@@ -27,7 +27,7 @@
 
 # 4. Bill of materials
 
-![bill2](https://user-images.githubusercontent.com/47130828/54327580-a27d3580-4630-11e9-9546-d97dc5f352c7.PNG)
+
 
 
 
@@ -44,7 +44,7 @@
 
 # 4. Bill of materials
 
-![bill3](https://user-images.githubusercontent.com/47130828/54327483-503c1480-4630-11e9-86cf-8c421bc8acfd.PNG)
+
 
 # Virtual  Integration
 
