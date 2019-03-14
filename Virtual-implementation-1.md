@@ -2,7 +2,7 @@
 # Sub-system- 1
 # 1. 3-D diagram
 
-
+![Screenshot (33)](https://user-images.githubusercontent.com/47130873/54331106-6b158580-463e-11e9-8bd4-3fde3720f1ea.png)
 
 # 2. Flow chart
 
