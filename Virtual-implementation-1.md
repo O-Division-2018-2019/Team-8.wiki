@@ -21,6 +21,7 @@
 
 # 2. Flow chart
 
+![flow chart for exploration](https://user-images.githubusercontent.com/47130828/54328166-e40ee000-4632-11e9-8695-76cf6f9ef428.png)
 
 # 3. Circuit diagram
 
