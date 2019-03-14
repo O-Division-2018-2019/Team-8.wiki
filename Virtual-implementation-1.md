@@ -13,6 +13,7 @@
 
 # 4. Bill of materials
 
+![bill1](https://user-images.githubusercontent.com/47130828/54327379-eb80ba00-462f-11e9-8272-c854003444de.PNG)
 
 # Sub-system - 2
 # 1. 3-D diagram
