@@ -53,6 +53,7 @@
 
 # 2. Integrated  flow chart
 
+![char3](https://user-images.githubusercontent.com/47130828/54328093-a27e3500-4632-11e9-8f1a-f4e5adc96649.png)
 
 # 3. Integrated circuit diagram
 
