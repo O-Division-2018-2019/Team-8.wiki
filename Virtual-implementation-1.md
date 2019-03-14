@@ -30,6 +30,9 @@
 
 # 3. Circuit diagram
 
+![Screenshot (5)](https://user-images.githubusercontent.com/47130828/54331222-04dd3280-463f-11e9-8bf9-1f1b1da758cf.png)
+
+
 
 # 4. Bill of materials
 
