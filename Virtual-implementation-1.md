@@ -50,7 +50,8 @@
 
 # 3. Circuit diagram
 
-![Screenshot (3)](https://user-images.githubusercontent.com/47130828/54328240-37812e00-4633-11e9-9439-ad6345471b09.png)
+![Screenshot (9)](https://user-images.githubusercontent.com/47130828/54332149-e8db9000-4642-11e9-84be-1150a88f682b.png)
+
 
 # 4. Bill of materials
 
