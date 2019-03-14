@@ -11,7 +11,7 @@
 
 # 3. Circuit diagram
 
-![Screenshot (4)](https://user-images.githubusercontent.com/47130828/54330890-7f0cb780-463d-11e9-8324-62ff90974cc6.png)
+![Screenshot (7)](https://user-images.githubusercontent.com/47130828/54331451-1115bf80-4640-11e9-864d-c271a7d65000.png)
 
 
 
