@@ -69,8 +69,7 @@
 
 # 3. Integrated circuit diagram
 
-![Screenshot (8)](https://user-images.githubusercontent.com/47130828/54331775-846c0100-4641-11e9-9f46-d3c680d59ed1.png)
-
+![Screenshot (10)](https://user-images.githubusercontent.com/47130828/54333024-be8bd180-4646-11e9-9dfe-02a5789b90c1.png)
 
 
 # 4. Integrated  bill of materials
