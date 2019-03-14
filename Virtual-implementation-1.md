@@ -3,6 +3,7 @@
 # 1. 3-D diagram
 
 
+
 # 2. Flow chart
 
 ![image](https://user-images.githubusercontent.com/47132090/54153540-df490100-4465-11e9-86b4-b20a16b0d1b9.png)
@@ -54,6 +55,7 @@
 # Virtual  Integration
 
 # 1. Integrated 3-D diagram
+![Screenshot (34)](https://user-images.githubusercontent.com/47130873/54330895-859b2f00-463d-11e9-8a23-e7c999c13996.png)
 
 
 # 2. Integrated  flow chart
