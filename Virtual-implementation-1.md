@@ -58,3 +58,6 @@
 
 
 # 4. Integrated  bill of materials
+
+![bill1](https://user-images.githubusercontent.com/47130828/54327783-67c7cd00-4631-11e9-85c3-26b4307fdb50.PNG)
+
