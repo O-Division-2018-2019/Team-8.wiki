@@ -1,5 +1,5 @@
 # VIRTUAL IMPLEMENTATION
-# Sub-system - 1
+# Sub-system- 1
 # 1. 3-D diagram
 
 
