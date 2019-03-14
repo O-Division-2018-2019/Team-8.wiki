@@ -27,7 +27,7 @@
 
 # 4. Bill of materials
 
-
+![bill2 (2)](https://user-images.githubusercontent.com/47130828/54327772-4ebf1c00-4631-11e9-839b-fbe1484210f8.PNG)
 
 
 
