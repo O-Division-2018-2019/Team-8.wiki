@@ -44,7 +44,7 @@
 
 # 4. Bill of materials
 
-
+![bill3](https://user-images.githubusercontent.com/47130828/54327775-5aaade00-4631-11e9-8d25-96f307c7728e.PNG)
 
 # Virtual  Integration
 
