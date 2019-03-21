@@ -14,6 +14,16 @@
 
 
 # Bill of materials
+|SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---|---|---|---|---|
+|1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
+|2.| DC motor|--|12 V, 30 rpm|2|--|
+|3.|Jumper wires|solid copper|male and female connectors|30|--|
+|4.|Nuts and bolts|metal|--|30|--|
+|5.|Micro-controller|arduino mega|AT2560|1|--|
+|6.|Bread board|hard fibre|--|1|--|
+|7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
+
 
 # Subsystem - 2
 
