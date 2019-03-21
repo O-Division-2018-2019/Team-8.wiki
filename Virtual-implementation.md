@@ -36,7 +36,18 @@
 
 # Flow chart
 
+![IMG-20190318-WA0026](https://user-images.githubusercontent.com/47132090/54736728-9108d000-4bd2-11e9-920c-8b0ae01556a6.jpg)
+
 # Circuit diagram
 
 
+# Bill of materials
+
+# Integrated system
+
+#3-dimensional diagram
+# Flow chart
+
+
+# Circuit diagram
 # Bill of materials
