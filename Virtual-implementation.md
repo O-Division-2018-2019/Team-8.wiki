@@ -45,9 +45,10 @@
 
 # Integrated system
 
-#3-dimensional diagram
-# Flow chart
+# 3-dimensional diagram
+# Integrated flow chart
 
+![final flow1](https://user-images.githubusercontent.com/47132090/54736740-99610b00-4bd2-11e9-95c5-658814b32326.PNG)
 
-# Circuit diagram
-# Bill of materials
+# Integrated circuit diagram
+# Integrated bill of materials
