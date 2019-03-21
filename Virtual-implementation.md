@@ -22,6 +22,8 @@
 
 # Flow chart
 
+![IMG-20190318-WA0025](https://user-images.githubusercontent.com/47132090/54736721-82bab400-4bd2-11e9-87fb-9dea77490d7e.jpg)
+
 # Circuit diagram
 
 
