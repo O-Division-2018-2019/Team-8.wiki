@@ -74,10 +74,30 @@
 
 # Integrated system
 
-# 3-dimensional diagram
+# Integrated 3-dimensional diagram
+
 # Integrated flow chart
 
 ![final flow1](https://user-images.githubusercontent.com/47132090/54736740-99610b00-4bd2-11e9-95c5-658814b32326.PNG)
 
 # Integrated circuit diagram
+
 # Integrated bill of materials
+
+|SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
+|-----|---|---|---|---|---|
+|1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
+|2.| DC motor|--|12 V, 30 rpm|2|--|
+|3.|Jumper wires|solid copper|male and female connectors|30|--|
+|4.|Nuts and bolts|metal|--|30|--|
+|5.|Micro-controller|arduino mega|AT2560|1|--|
+|6.|Bread board|hard fibre|--|1|--|
+|7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
+|8.|Polishing brush rollers|sponge|length 240mm,height 40mm|2|wrapping and fixing||
+|9.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
+|10.|pipe|hard plastic|0.5 inch diameter,29 inches in length|1|bending|
+|11.|pipe|soft plastic|0.5 inch diameter,15 inches in length|3|bending|
+|12.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
+|13.|Air blower      |nozzle,blower,tough fibre  |620W,3.5 m3 per minute    |1 |--|
+
+
