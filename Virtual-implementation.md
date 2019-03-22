@@ -38,6 +38,7 @@
 
 # Circuit diagram
 
+![polishing](https://user-images.githubusercontent.com/47130828/54814390-a0ad1500-4cb5-11e9-99e0-bd2d30776fb9.png)
 
 # Bill of materials
 
