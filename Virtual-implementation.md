@@ -85,6 +85,8 @@
 
 # Integrated circuit diagram
 
+![final circuit](https://user-images.githubusercontent.com/47130828/54814466-d651fe00-4cb5-11e9-9ec0-145cfe4e6de7.png)
+
 # Integrated bill of materials
 
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
