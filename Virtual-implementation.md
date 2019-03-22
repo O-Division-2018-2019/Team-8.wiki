@@ -8,7 +8,8 @@
 
 # Flow chart
 
-![IMG-20190318-WA0025](https://user-images.githubusercontent.com/47132090/54813270-32675300-4cb3-11e9-925b-1d1e59421ea5.jpg)
+![flow1 (4)](https://user-images.githubusercontent.com/47132090/54813793-55463700-4cb4-11e9-89a9-ca0532fb2dac.png)
+
 
 # Circuit diagram
 
@@ -17,7 +18,7 @@
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
 |1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
-|2.| DC motor|--|12 V, 30 rpm|2|--|
+|2.| DC motor|--|12 V, 60 rpm|2|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Nuts and bolts|metal|--|30|--|
 |5.|Micro-controller|arduino mega|AT2560|1|--|
@@ -42,7 +43,7 @@
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
 |1.|Polishing brush rollers|sponge|length 240mm,height 40mm|2|wrapping and fixing||
-|2.| DC motor|--|12 V, 30 rpm|1|--|
+|2.| DC motor|--|12 V, 60 rpm|1|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Micro-controller|arduino mega|AT2560|1|--|
 |5.|Bread board|hard fibre|--|1|--|
@@ -87,7 +88,7 @@
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
 |1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
-|2.| DC motor|--|12 V, 30 rpm|2|--|
+|2.| DC motor|--|12 V, 60 rpm|2|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Nuts and bolts|metal|--|30|--|
 |5.|Micro-controller|arduino mega|AT2560|1|--|
