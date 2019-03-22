@@ -8,7 +8,7 @@
 
 # Flow chart
 
-![flow1](https://user-images.githubusercontent.com/47132090/54812580-6b062d00-4cb1-11e9-9e04-128c60790788.png)
+![image](https://user-images.githubusercontent.com/47132090/54812775-f384cd80-4cb1-11e9-8410-e79ced7786eb.png)
 
 
 # Circuit diagram
