@@ -72,7 +72,7 @@
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
 |1.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
-|2.|Air blower      |nozzle,blower,tough fibre  |620W,3.5 m3 per minute    |1 |--|
+|2.|Air blower      |nozzle,blower,tough fibre  |10W,12 V   |1 |--|
 |3.|Jumper wires    |solid copper               |male and female connectors|30|--|
 |4.|Micro-controller|arduino mega               |AT2560                    |1 |--|
 |5.|Bread board     |hard fibre                 |--                        |1 |--|
@@ -105,6 +105,6 @@
 |10.|pipe|hard plastic|0.5 inch diameter,29 inches in length|1|bending|
 |11.|pipe|soft plastic|0.5 inch diameter,15 inches in length|3|bending|
 |12.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
-|13.|Air blower      |nozzle,blower,tough fibre  |620W,3.5 m3 per minute    |1 |--|
+|13.|Air blower      |nozzle,blower,tough fibre  |10W,12 V    |1 |--|
 
 
