@@ -18,13 +18,13 @@
 # Bill of materials
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
-|1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
+|1.|Bristle brush rollers|hard nylon fibre|length 150mm,height 40mm|2|wrapping and fixing||
 |2.| DC motor|--|12 V, 60 rpm|2|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Nuts and bolts|metal|--|30|--|
 |5.|Micro-controller|arduino mega|AT2560|1|--|
 |6.|Bread board|hard fibre|--|1|--|
-|7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
+|7.|Cleaning brush rollers|sponge|length 250mm, height 40mm|3|wrapping |
 |8.|Supporting rod|metal|length 140mm,breadth 2mm|6|cutting|
 
 
@@ -46,7 +46,7 @@
 
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
-|1.|Polishing brush rollers|sponge|length 240mm,height 40mm|2|wrapping and fixing||
+|1.|Polishing brush rollers|sponge|length 250mm,height 40mm|2|wrapping and fixing||
 |2.| DC motor|--|12 V, 60 rpm|1|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Micro-controller|arduino mega|AT2560|1|--|
@@ -98,14 +98,14 @@
 
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
-|1.|Bristle brush rollers|hard nylon fibre|length 240mm,height 40mm|2|wrapping and fixing||
+|1.|Bristle brush rollers|hard nylon fibre|length 150mm,height 40mm|2|wrapping and fixing||
 |2.| DC motor|--|12 V, 60 rpm|2|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Nuts and bolts|metal|--|30|--|
 |5.|Micro-controller|arduino mega|AT2560|1|--|
 |6.|Bread board|hard fibre|--|1|--|
-|7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
-|8.|Polishing brush rollers|sponge|length 240mm,height 40mm|2|wrapping and fixing||
+|7.|Cleaning brush rollers|sponge|length 250mm, height 40mm|3|wrapping |
+|8.|Polishing brush rollers|sponge|length 250mm,height 40mm|2|wrapping and fixing||
 |9.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
 |10.|pipe|soft plastic|0.5 inch diameter,29 inches in length|3|bending|
 |11.|pipe|soft plastic|0.5 inch diameter,3 inches in length|1|bending|
