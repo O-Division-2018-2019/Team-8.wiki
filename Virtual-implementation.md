@@ -52,8 +52,9 @@
 |4.|Micro-controller|arduino mega|AT2560|1|--|
 |5.|Bread board|hard fibre|--|1|--|
 |6.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
-|7.|pipe|hard plastic|0.5 inch diameter,29 inches in length|1|bending|
-|8.|pipe|soft plastic|0.5 inch diameter,15 inches in length|3|bending|
+|7.|pipe|soft plastic|0.5 inch diameter,29 inches in length|3|bending|
+|8.|pipe|soft plastic|0.5 inch diameter,3 inches in length|1|bending|
+|9.|pipe connector|fibre|0.5 inch|1|--|
 
 # Subsystem - 3
 
@@ -106,11 +107,11 @@
 |7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
 |8.|Polishing brush rollers|sponge|length 240mm,height 40mm|2|wrapping and fixing||
 |9.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
-|10.|pipe|hard plastic|0.5 inch diameter,29 inches in length|1|bending|
-|11.|pipe|soft plastic|0.5 inch diameter,15 inches in length|3|bending|
+|10.|pipe|soft plastic|0.5 inch diameter,29 inches in length|3|bending|
+|11.|pipe|soft plastic|0.5 inch diameter,3 inches in length|1|bending|
 |12.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
 |13.|Air blower      |nozzle,blower,tough fibre  |10W,12 V    |1 |--|
 |14.|Tray|metal|length=260mm,breadth=260mm|1|shaping|
 |15.|Supporting rod|metal|length 140mm,breadth 2mm|6|cutting|
-
+|16.|pipe connector|fibre|0.5 inch|1|--|
 
