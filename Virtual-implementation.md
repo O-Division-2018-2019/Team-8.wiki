@@ -25,6 +25,7 @@
 |5.|Micro-controller|arduino mega|AT2560|1|--|
 |6.|Bread board|hard fibre|--|1|--|
 |7.|Cleaning brush rollers|sponge|length 240mm, height 40mm|3|wrapping |
+|8.|Supporting rod|metal|length 140mm,breadth 2mm|6|cutting|
 
 
 # Subsystem - 2
@@ -110,5 +111,6 @@
 |12.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
 |13.|Air blower      |nozzle,blower,tough fibre  |10W,12 V    |1 |--|
 |14.|Tray|metal|length=260mm,breadth=260mm|1|shaping|
+|15.|Supporting rod|metal|length 140mm,breadth 2mm|6|cutting|
 
 
