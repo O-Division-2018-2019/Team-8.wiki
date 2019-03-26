@@ -84,7 +84,7 @@
 
 # Integrated 3-dimensional diagram
 
-![Screenshot (66)](https://user-images.githubusercontent.com/47130873/54864907-affa9400-4d83-11e9-82d2-51e887af5b49.png)
+![Screenshot (68)](https://user-images.githubusercontent.com/47130873/54976912-c726c500-4fc1-11e9-8b41-810c283be651.png)
 
 # Integrated flow chart
 
