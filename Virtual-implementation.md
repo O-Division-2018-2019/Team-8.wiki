@@ -51,10 +51,7 @@
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Micro-controller|arduino mega|AT2560|1|--|
 |5.|Bread board|hard fibre|--|1|--|
-|6.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
-|7.|pipe|soft plastic|0.5 inch diameter,29 inches in length|3|bending|
-|8.|pipe|soft plastic|0.5 inch diameter,3 inches in length|1|bending|
-|9.|pipe connector|fibre|0.5 inch|1|--|
+|6.|pipe connector|fibre|0.5 inch|1|--|
 
 # Subsystem - 3
 
@@ -77,9 +74,11 @@
 |1.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
 |2.|Air blower      |nozzle,blower,tough fibre  |10W,12 V   |1 |--|
 |3.|Jumper wires    |solid copper               |male and female connectors|30|--|
-|4.|Micro-controller|arduino mega               |AT2560                    |1 |--|
-|5.|Bread board     |hard fibre                 |--                        |1 |--|
-|6.|Tray|metal|length=260mm,breadth=260mm|1|shaping|
+|4.|Fabricating material|foam sheet|lenght 50cm,breadth 50cm, height 12mm|1|cutting | 
+|5.|Micro-controller|arduino mega               |AT2560                    |1 |--|
+|6.|Bread board     |hard fibre                 |--                        |1 |--|
+|7.|Tray|metal|length=260mm,breadth=260mm|1|shaping|
+|8.|Base wooden plank|lenght 50cm, breadth 50 cm|1|cutting|
 # Integrated system
 
 # Integrated 3-dimensional diagram
@@ -99,16 +98,15 @@
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
 |-----|---|---|---|---|---|
 |1.|Bristle brush rollers|hard nylon fibre|length 150mm,height 40mm|2|wrapping and fixing||
-|2.| DC motor|--|12 V, 60 rpm|2|--|
+|2.| DC motor|--|12 V, 100 rpm|2|--|
 |3.|Jumper wires|solid copper|male and female connectors|30|--|
 |4.|Nuts and bolts|metal|--|30|--|
 |5.|Micro-controller|arduino mega|AT2560|1|--|
 |6.|Bread board|hard fibre|--|1|--|
 |7.|Cleaning brush rollers|sponge|length 250mm, height 40mm|3|wrapping |
 |8.|Polishing brush rollers|sponge|length 250mm,height 40mm|2|wrapping and fixing||
-|9.|liquid polish box|steel|length,breadth,height=90mm|1|cutting and shaping|
-|10.|pipe|soft plastic|0.5 inch diameter,29 inches in length|3|bending|
-|11.|pipe|soft plastic|0.5 inch diameter,3 inches in length|1|bending|
+|9.|Fabricating material|foam sheet|lenght 50cm,breadth 50cm, height 12mm|1|cutting | 
+|10.|Base wooden plank|lenght 50cm, breadth 50 cm|1|cutting| 
 |12.|LED light       |LED bulb, gallium phosphide|5mm diametre              |1 |--|
 |13.|Air blower      |nozzle,blower,tough fibre  |10W,12 V    |1 |--|
 |14.|Tray|metal|length=260mm,breadth=260mm|1|shaping|
