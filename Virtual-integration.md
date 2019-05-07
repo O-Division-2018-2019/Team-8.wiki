@@ -4,7 +4,8 @@
 
 # Integrated flow chart
 
-![final flow1](https://user-images.githubusercontent.com/47132090/54736740-99610b00-4bd2-11e9-95c5-658814b32326.PNG)
+![ee3](https://user-images.githubusercontent.com/47132090/57331363-0e15e780-7136-11e9-9f0c-7a92ae9ddca8.png)
+
 
 # Integrated circuit diagram
 
