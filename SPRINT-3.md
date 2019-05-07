@@ -54,13 +54,16 @@ digitalWrite(11,HIGH);
 
 ### Interaction aspect details
 
-There is data interaction between the air blower and bluetooth. When the button 
-is pressed a data is passed which will switch the blower in on phase.
+| | sub system 03||
+|--|-------------|---|
+| | sub system 01| sub system 02|
+|Energy interaction|No|No|
+|Data interaction|No|No|
+|Material interaction|Yes|No|
+|Spatial interaction|Yes|No|
 
-### Functionality Test Report
-
-When we press the blower button the air blower starts to blow the air.
-This was submitted on ......
+# Explanation:Sub system 02
+There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.
 
 ## 3-dimensional diagram
 
