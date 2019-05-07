@@ -7,8 +7,9 @@
 |1.|Polishing brush rollers|--|custom-made|synthetic paint brushes|fixing to rod|60 mins|
 |2.|DC motor|yes|--|metal shaft and plastic body|fixing it to the rod with the help of nylon pipe|30 mins|
 |3.|Jumper wires|yes|--|metal and alloy|connections|30 mins|
-|4.|Micro-controller(arduino mega AT2560)|yes|--|pcb|--|--|
+|4.|Micro-controller(arduino mega AT2560)|yes|--|pcb|connections|30 mins|
 |5.|Bread board|yes|--|hard fibre|connections|30 mins|
+|6.|bevel gears|--|custom-made|plastic fibre|fixing them to rod and arranging them at 90 degrees|10 mins|
 
 # Interaction aspect details
 
