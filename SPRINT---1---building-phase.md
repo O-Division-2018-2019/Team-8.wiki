@@ -23,6 +23,34 @@ Since there is usage of shoe,there exist material interaction.Between subsystem 
 
 
 # Program
+void setup
+
+{
+
+Serial.begin(9600);
+
+pinmode(5,OUTPUT);
+
+pinmode(6,OUTPUT);
+
+}
+
+void loop
+
+{
+
+int data==Serial.read()
+
+if (data==1)
+
+{
+
+difgitalwrite(5,HIGH);
+
+digitalwrite(6,LOW);
+
+}
+
 
 # 3-D diagram
 ![](https://user-images.githubusercontent.com/47130873/54864574-20eb7d00-4d7f-11e9-90b4-bcca3d40b9b4.png)
