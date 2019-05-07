@@ -25,6 +25,36 @@
 There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.
 
 # Program
+void setup
+
+{
+
+Serial.begin(9600);
+
+pinmode(7,OUTPUT);
+
+pinmode(8,OUTPUT);
+
+}
+
+void loop
+
+{
+
+int data==Serial.read()
+
+if (data==2)
+
+{
+
+difgitalwrite(7,HIGH);
+
+digitalwrite(8,LOW);
+
+}
+
+}
+
 
 # 3D diagram
 
