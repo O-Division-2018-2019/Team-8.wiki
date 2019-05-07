@@ -10,8 +10,14 @@ is used to indicate the completion of entire process.
  
 ### Fabrication plan 
 
-The airblower is fixed using a two-way insulating tape and programmed as shown below.
-We have used a two channel relay to run the air blower.This relay has been cased.
+|SL no|Part|Off-the shelf part|custom-made or hand crafted part|Type of Material|Fabrication process if needed|Approximate time needed for fabrication|
+|-----|---|---|---|---|---|----|
+|1.|Polishing brush rollers|--|custom-made|synthetic paint brushes|fixing to rod|60 mins|
+|2.|DC motor|yes|--|metal shaft and plastic body|fixing it to the rod with the help of nylon pipe|30 mins|
+|3.|Jumper wires|yes|--|metal and alloy|connections|30 mins|
+|4.|Micro-controller(arduino mega AT2560)|yes|--|pcb|connections|30 mins|
+|5.|Bread board|yes|--|hard fibre|connections|30 mins|
+|6.|bevel gears|--|custom-made|plastic fibre|fixing them to rod and arranging them at 90 degrees|10 mins|
 
 ### Program
 
@@ -21,9 +27,11 @@ void setup
 
 Serial.begin(9600);
 
-pinmode(5,OUTPUT);
+pinmode(9,OUTPUT);
 
-pinmode(6,OUTPUT);
+pinmode(10,OUTPUT);
+
+pinmode(11,OUTPUT)
 
 }
 
@@ -33,13 +41,17 @@ void loop
 
 int data==Serial.read()
 
-if (data==1)
+if (data==3)
 
 {
 
-difgitalwrite(5,HIGH);
+difgitalwrite(9,HIGH);
 
-digitalwrite(6,LOW);
+digitalwrite(10,LOW);
+
+digitalWrite(11,HIGH);
+
+}
 
 }
 
