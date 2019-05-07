@@ -3,10 +3,12 @@
 # Fabrication plan
 |Part|Off-the shelf part|custom-made/hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication|
 |--|--|--|--|--|--|
-|DC motor |yes|--|--|fixing|30 min|
-|Bristle brush roller|--|hand made|bristle mats|cutting and fixing|1 hour|
-|Bevel gear|yes|--|fibre|fi
-
+|Bristle  brush rollers|--|custom-made|	bristle mats|fixing to rod and compound gears|	1 hour|
+|DC motor|yes|--| stator and rotor|fixing it to the rods with the help of 6 mm nylon pipe|45 mins|
+|Jumper wires|yes|--|solid copper and tin plated wires|proper connections|30 mins|
+|Micro-controller(arduino mega AT2560)|	yes|	--|pcb|proper connections|30 mins|
+|Bread board|	yes|--	|hard fibre| fixing and connections|30 mins|
+|bevel gears|--	|custom-made|plastic fibre|fixing them to rod and arranging them at 90 degrees|	30 mins|
 
 
 # Interaction aspect details
@@ -36,6 +38,11 @@ pinmode(5,OUTPUT);
 
 pinmode(6,OUTPUT);
 
+pinmode(7,OUTPUT);
+
+pinmode(8,OUTPUT);
+
+
 }
 
 void loop
@@ -48,12 +55,20 @@ if (data==1)
 
 {
 
-difgitalwrite(5,HIGH);
+digitalWrite(5,HIGH);
 
-digitalwrite(6,LOW);
+digitalWrite(6,LOW);
 
 }
+if (data==2)
 
+{
+
+digitalWrite(7,HIGH);
+
+digitalWrite(8,LOW);
+
+}
 }
 
 # 3-D diagram
