@@ -8,9 +8,9 @@
 
 # Interaction aspect details
 
-|        |Subsystem 01|          |          
+|        |Subsystem 1 |          |          
 |--------|------------|----------|
-|        |subsystem 2|subsystem 3|
+|        |subsystem 2 |subsystem 3|
 |Energy interaction| No | Yes  |   
 |Data interaction| Yes  | No  | 
 |Material interaction|  Yes  | Yes | 
