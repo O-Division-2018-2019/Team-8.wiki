@@ -1,0 +1,1 @@
+Our need statement is to design an automatic shoe polishing machine which is compatible.
