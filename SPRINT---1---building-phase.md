@@ -38,9 +38,7 @@ pinmode(5,OUTPUT);
 
 pinmode(6,OUTPUT);
 
-pinmode(7,OUTPUT);
 
-pinmode(8,OUTPUT);
 
 
 }
@@ -60,15 +58,7 @@ digitalWrite(5,HIGH);
 digitalWrite(6,LOW);
 
 }
-if (data==2)
 
-{
-
-digitalWrite(7,HIGH);
-
-digitalWrite(8,LOW);
-
-}
 }
 
 # 3-D diagram
