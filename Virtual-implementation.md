@@ -48,7 +48,7 @@
 |-----|---|---|---|---|---|
 |1.|Polishing brush rollers|sponge|length 250mm,height 40mm|2|wrapping and fixing||
 |2.| DC motor|--|12 V, 60 rpm|1|--|
-|3.|Jumper wires|solid copper|male and female connectors|30|--|
+|3.|Jumper wires|solid copper||30|--|
 |4.|Micro-controller|arduino mega|AT2560|1|--|
 |5.|Bread board|hard fibre|--|1|--|
 |6.|pipe connector|fibre|0.5 inch|1|--|
