@@ -1,8 +1,11 @@
 # Building phase
 # Pre-polishing
 # Fabrication plan
-|Part|Off-the shelf part| custom-made or hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication|
+|Part|Off-the shelf part|custom-made/hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication|
 |--|--|--|--|--|--|
+|DC motor |yes|--|--|fixing|30 min|
+|Bristle brush roller|--|hand made|bristle mats|cutting and fixing|1 hour|
+|Bevel gear|yes|--|fibre|fi
 
 
 
