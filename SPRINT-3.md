@@ -12,12 +12,9 @@ is used to indicate the completion of entire process.
 
 |SL no|Part|Off-the shelf part|custom-made or hand crafted part|Type of Material|Fabrication process if needed|Approximate time needed for fabrication|
 |-----|---|---|---|---|---|----|
-|1.|Polishing brush rollers|--|custom-made|synthetic paint brushes|fixing to rod|60 mins|
-|2.|DC motor|yes|--|metal shaft and plastic body|fixing it to the rod with the help of nylon pipe|30 mins|
-|3.|Jumper wires|yes|--|metal and alloy|connections|30 mins|
-|4.|Micro-controller(arduino mega AT2560)|yes|--|pcb|connections|30 mins|
-|5.|Bread board|yes|--|hard fibre|connections|30 mins|
-|6.|bevel gears|--|custom-made|plastic fibre|fixing them to rod and arranging them at 90 degrees|10 mins|
+|1.|Air blower |Yes|---|plastic body |fixing in the compartment |20 mins|
+|2.|LED light |yes|--|Metal and glass |fixing on the clamp |10 mins|
+
 
 ### Program
 
@@ -64,3 +61,7 @@ is pressed a data is passed which will switch the blower in on phase.
 
 When we press the blower button the air blower starts to blow the air.
 This was submitted on ......
+
+## 3-dimensional diagram
+
+![Screenshot (64)](https://user-images.githubusercontent.com/47130873/54864925-f7812000-4d83-11e9-9370-63aa876cd8bc.png)
