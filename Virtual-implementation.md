@@ -7,7 +7,10 @@
 
 
 # Flow chart
+![]( ![ee1](https://user-images.githubusercontent.com/47132090/57330749-93989800-7134-11e9-9fbe-bdf2e32dbad8.PNG))
 
+
+![ee3](https://user-images.githubusercontent.com/47132090/57331363-0e15e780-7136-11e9-9f0c-7a92ae9ddca8.png)
 
 
 
@@ -36,7 +39,7 @@
 
 # Flow chart
 
-![IMG-20190318-WA0025](https://user-images.githubusercontent.com/47132090/54736721-82bab400-4bd2-11e9-87fb-9dea77490d7e.jpg)
+![]( ![ee2](https://user-images.githubusercontent.com/47132090/57331011-4537c900-7135-11e9-8e25-d102ab90381c.png))
 
 # Circuit diagram
 
