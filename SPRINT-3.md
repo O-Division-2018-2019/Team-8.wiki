@@ -52,7 +52,7 @@ digitalWrite(11,HIGH);
 
 }
 
-### Interaction aspect details
+###Interaction phase
 
 | | sub system 03||
 |--|-------------|---|
@@ -62,8 +62,9 @@ digitalWrite(11,HIGH);
 |Material interaction|Yes|No|
 |Spatial interaction|Yes|No|
 
-# Explanation:Sub system 02
-There is transfer of energy for the process of cleaning and polishing hence there exists energy interaction between sub system 02 and subsystem 03.Since the commands are passed for the process to start there is data interaction between sub system 02 and 03.
+# Explanation:Sub system 03:
+There exists material interaction between sub system 03 and 01 since shoe is a material here,there also exists spatial interaction since the dimensions of the shoe is required.After the completion of work the machine has to indicate the completion of work hence there exists data interaction between sub system 03 and 02.
+
 
 ## 3-dimensional diagram
 
