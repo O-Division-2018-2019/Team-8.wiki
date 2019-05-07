@@ -14,6 +14,7 @@ is used to indicate the completion of entire process.
 |-----|---|---|---|---|---|----|
 |1.|Air blower |Yes|---|plastic body |fixing in the compartment |20 mins|
 |2.|LED light |yes|--|Metal and glass |fixing on the clamp |10 mins|
+|3.|Dust collecting tray|--|hand made|aluminium metal sheet|bending and shaping|25 mins|
 
 
 ### Program
