@@ -2,7 +2,7 @@
 # Pre-polishing
 # Fabrication plan
 |Part|Off-the shelf part| custom-made or hand crafted part|Type of Material|Fabrication process needed|Approximate time needed for fabrication|
-
+|--|--|--|--|--|--|
 
 
 
@@ -16,7 +16,7 @@
 |Material interaction|  Yes  | Yes | 
 |spatial interaction| No | Yes | 
 
-# Explanation: Sub system 01
+# Explanation: 
 There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
 Since there is usage of shoe,there exist material interaction.Between subsystem 01 and 03 supply of power is needed hence there is energy interaction and also there is transfer of liquid polisher for cleaning.Since the dimensions of the shoe are considered there exists spatial interaction between sub system 01 and 03.
 
