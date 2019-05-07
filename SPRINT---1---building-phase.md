@@ -5,11 +5,20 @@
 
 
 
+
 # Interaction aspect details
-|Functions|Planned inputs for the function|Test procedure for checking function|Expected outputs for the function|Actual outputs after testing |Pass / Fail|
 
- 
+|        |Subsystem 01|          |          
+|--------|------------|----------|
+|        |subsystem 2|subsystem 3|
+|Energy interaction| No | Yes  |   
+|Data interaction| Yes  | No  | 
+|Material interaction|  Yes  | Yes | 
+|spatial interaction| No | Yes | 
 
+# Explanation: Sub system 01
+There is data interaction between subsystem 01 and subsystem 02 as there is passing of the commands for further process.
+Since there is usage of shoe,there exist material interaction.Between subsystem 01 and 03 supply of power is needed hence there is energy interaction and also there is transfer of liquid polisher for cleaning.Since the dimensions of the shoe are considered there exists spatial interaction between sub system 01 and 03.
 
 
 
