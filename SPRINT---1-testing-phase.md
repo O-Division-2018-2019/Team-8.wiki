@@ -5,4 +5,4 @@
 
 
 # Observations
-After uploading the code by the arduino program, a proper data input  that is '1' when given through Bluetooth module the dc motor started to rotate that in turn  drive the compound  gears  and both bristle brush rollers started to rotate in opposite direction . Finally  it cleaned the sole of shoes.
+After uploading the arduino program, a proper data input  that is '1' when given through Bluetooth module the dc motor started to rotate that in turn  drive the compound  gears  and both bristle brush rollers started to rotate in opposite direction . Finally  it cleaned the sole of shoes.
