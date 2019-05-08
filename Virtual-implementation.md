@@ -15,7 +15,8 @@
 
 # Circuit diagram
 
-![prepolishing](https://user-images.githubusercontent.com/47130828/54814240-4f9d2100-4cb5-11e9-9901-a631df349355.png)
+![polishing](https://user-images.githubusercontent.com/47130828/54814390-a0ad1500-4cb5-11e9-99e0-bd2d30776fb9.png)
+
 
 # Bill of materials
 |SL no|Part name|Material with which the part is made up of|Description about the part|Quantity required|Fabrication process if needed|
