@@ -70,3 +70,10 @@ There exists material interaction between sub system 03 and 01 since shoe is a m
 ## 3-dimensional diagram
 
 ![Screenshot (64)](https://user-images.githubusercontent.com/47130873/54864925-f7812000-4d83-11e9-9370-63aa876cd8bc.png)
+
+# Built sub-system 3
+
+![air](https://user-images.githubusercontent.com/47130828/57348442-b302e580-7173-11e9-8f76-68800abad51d.jpg)
+
+
+![led](https://user-images.githubusercontent.com/47130828/57348448-b5653f80-7173-11e9-890e-a43360f85a4c.jpg)
