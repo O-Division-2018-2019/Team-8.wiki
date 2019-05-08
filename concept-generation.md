@@ -75,7 +75,7 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # CONCEPTUAL DESIGN 2
 
-![screenshot 18](https://user-images.githubusercontent.com/47130873/52987641-f6c23a80-3421-11e9-9ce3-5b37c715fa16.png)
+![image](https://user-images.githubusercontent.com/47132090/53741433-64f40c00-3ebc-11e9-9002-1d14c0484b0f.png)
 
 
 # CONCEPTUAL DESIGN 3
@@ -84,4 +84,4 @@ As per the client's need ,a shoe polishing machine is to be prepared that is com
 
 # CONCEPTUAL DESIGN 4
 
-![image](https://user-images.githubusercontent.com/47132090/53741433-64f40c00-3ebc-11e9-9002-1d14c0484b0f.png)
+![screenshot 18](https://user-images.githubusercontent.com/47130873/52987641-f6c23a80-3421-11e9-9ce3-5b37c715fa16.png)
