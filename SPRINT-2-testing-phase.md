@@ -3,3 +3,4 @@
 |--|--|--|--|--|--|
 |polishing|liquid polisher|program for dc motor to rotate brushes|polishing all the corners of the shoe|polishing all the corners of the shoe|pass|
 
+# Observations
